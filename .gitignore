@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+project_venv/
+.env
+
+# Архивы
+*.zip
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Служебные результаты разработки
+artifacts/
+*.pt
+*.pth
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Изображения датасета скачиваются скриптом data/download_data.py
+data/fashion_project_dataset/images/
